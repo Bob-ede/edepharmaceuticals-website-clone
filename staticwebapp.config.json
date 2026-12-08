@@ -1,0 +1,26 @@
+{
+  "trailingSlash": "never",
+  "routes": [
+    { "route": "/index.html", "redirect": "/", "statusCode": 301 },
+    { "route": "/pipeline.html", "redirect": "/pipeline", "statusCode": 301 },
+    { "route": "/partnering.html", "redirect": "/partnering", "statusCode": 301 },
+    { "route": "/events.html", "redirect": "/events", "statusCode": 301 },
+    { "route": "/contact.html", "redirect": "/contact", "statusCode": 301 },
+    { "route": "/privacy.html", "redirect": "/privacy", "statusCode": 301 },
+    { "route": "/terms.html", "redirect": "/terms", "statusCode": 301 },
+    { "route": "/pipeline", "rewrite": "/pipeline.html" },
+    { "route": "/partnering", "rewrite": "/partnering.html" },
+    { "route": "/events", "rewrite": "/events.html" },
+    { "route": "/contact", "rewrite": "/contact.html" },
+    { "route": "/privacy", "rewrite": "/privacy.html" },
+    { "route": "/terms", "rewrite": "/terms.html" }
+  ],
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "responseOverrides": {
+    "404": { "redirect": "/", "statusCode": 302 }
+  }
+}
